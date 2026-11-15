@@ -1,9 +1,9 @@
 ## Life Pro Manager
-A to-do list manager in C# with WinForms and a SQLite database for local storage.
+A to-do list manager built with C#, WinForms, and SQLite for local data storage.
 
-Includes topic-based lists and a birthday calendar covering the entire year.
+Uses fuzzy matching with the Levenshtein distance algorithm to find similar words, even when they contain small spelling mistakes or typos.
 
-This fork is the actively maintained version, as the original co-author has stopped its development.
+This fork is the actively maintained version, as the original co-author has discontinued development.
 
   <a href="https://github.com/laurentbarraud/LifeProManager/releases">
   <img src="https://img.shields.io/badge/release-stable-64B07B" alt="Release"></a>
