@@ -3,7 +3,8 @@
 /// <version>1.8.3</version>
 /// <date>July 5th, 2026</date>
 
-using Microsoft.Win32;
+using Microsoft.Win32; // This library is used to give a fade animation 
+to the window. 
 using System.ComponentModel;
 using System.Drawing.Imaging;
 using System.Globalization;
