@@ -1,7 +1,7 @@
 ﻿/// <file>LocalizationManager.cs</file>
 /// <author>Laurent Barraud</author>
 /// <version>1.8.3</version>
-/// <date>July 5th, 2026</date>
+/// <date>November 28th, 2026</date>
 
 using System;
 using System.Globalization;

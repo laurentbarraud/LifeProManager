@@ -1,7 +1,7 @@
 /// <file>Program.cs</file>
 /// <author>Laurent Barraud, David Rossy and Julien Terrapon</author>
 /// <version>1.8.3</version>
-/// <date>July 5th, 2026</date>
+/// <date>November 28th, 2026</date>
 
 using Microsoft.Data.Sqlite;
 using System;
@@ -55,34 +55,25 @@ namespace LifeProManager
         /// </summary>
         private static void InitializeDatabase()
         {
-            string dbFolder = Path.Combine(Environment.GetFolderPath(Environment.SpecialFolder.ApplicationData),
-                "LifeProManager");
+            string dbFolder = Path.Combine(
+            Environment.GetFolderPath(Environment.SpecialFolder.ApplicationData),
+            "LifeProManager");
 
             Directory.CreateDirectory(dbFolder);
 
             string dbPath = Path.Combine(dbFolder, "LPM_DB.db");
 
-            // If the database file does not exist
             if (!File.Exists(dbPath))
             {
-                // Creates the empty database file
-                using (var conn = new SqliteConnection($"Data Source={dbPath}"))
-                {
-                    conn.Open();
-                }
-
-                // Creates tables using a temporary DBConnection
-                new DBConnection().CreateTablesAndInsertInitialData();
+                new DBConnection().CreateInitialDatabase();
                 return;
             }
 
-            // If the database file exists, check its integrity
             DbConn = new DBConnection();
-            bool dbValid = DbConn.CheckDBIntegrity();
 
-            if (!dbValid)
+            if (!DbConn.CheckDBIntegrity())
             {
-                new DBConnection().CreateTablesAndInsertInitialData();
+                DbConn.CreateInitialDatabase();
             }
         }
 

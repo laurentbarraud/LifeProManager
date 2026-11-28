@@ -1,11 +1,11 @@
 ﻿/// <file>DBConnection.cs</file>
 /// <author>Laurent Barraud, David Rossy and Julien Terrapon</author>
-/// <version>1.8.4</version>
-/// <date>November 13th, 2026</date>
+/// <version>1.8.3</version>
+/// <date>November 28th, 2026</date>
 
-using System;
-using System.Data;
 using Microsoft.Data.Sqlite;
+using System.Data;
+using System.Reflection;
 
 namespace LifeProManager
 {
@@ -28,7 +28,7 @@ namespace LifeProManager
 
             string dbPath = Path.Combine(dbFolder, "LPM_DB.db");
 
-            // Toujours ouvrir la connexion : SQLite crée le fichier si nécessaire
+            // Always open the connection: SQLite creates the file if necessary
             if (sqliteConn == null)
             {
                 sqliteConn = new SqliteConnection($"Data Source={dbPath}");
@@ -90,6 +90,27 @@ namespace LifeProManager
 
             int TotalTasksToComplete = Convert.ToInt32(cmd.ExecuteScalar());
             return TotalTasksToComplete;
+        }
+
+        /// <summary>
+        /// Recreates the database structure by executing the embedded SQL script.
+        /// Existing tables are dropped and recreated, resulting in an empty database.
+        /// </summary>
+        public void CreateInitialDatabase()
+        {
+            var assembly = Assembly.GetExecutingAssembly();
+
+            using Stream stream =
+                assembly.GetManifestResourceStream(
+                    "LifeProManager.Scripts.createInitialDatabase.sql")!;
+
+            using StreamReader reader = new(stream);
+
+            string script = reader.ReadToEnd();
+
+            using SqliteCommand command = sqliteConn.CreateCommand();
+            command.CommandText = script;
+            command.ExecuteNonQuery();
         }
 
         /// <summary>

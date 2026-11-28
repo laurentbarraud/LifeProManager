@@ -1,10 +1,9 @@
 ﻿/// <file>frmMain.cs</file>
 /// <author>Laurent Barraud, David Rossy and Julien Terrapon</author>
 /// <version>1.8.3</version>
-/// <date>July 5th, 2026</date>
+/// <date>November 28th, 2026</date>
 
-using Microsoft.Win32; // This library is used to give a fade animation 
-to the window. 
+using Microsoft.Win32; // This library is used to give a fade animation to the window. 
 using System.ComponentModel;
 using System.Drawing.Imaging;
 using System.Globalization;
@@ -2694,6 +2693,8 @@ namespace LifeProManager
             {
                 ApplySettingsLayout();
             }
+
+            ApplyResponsiveLayout();
         }
 
         /// <summary>

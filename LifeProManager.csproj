@@ -21,7 +21,15 @@
   </ItemGroup>
 
   <ItemGroup>
-    <None Remove="LPM_DB.db" />
+    <None Remove="scripts\createInitialDatabase.sql" />
+    <None Remove="scripts\insertMockData.sql" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <EmbeddedResource Include="scripts\createInitialDatabase.sql">
+      <CopyToOutputDirectory>Never</CopyToOutputDirectory>
+    </EmbeddedResource>
+    <EmbeddedResource Include="scripts\insertMockData.sql" />
   </ItemGroup>
 
   <ItemGroup>
