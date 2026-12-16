@@ -37,14 +37,18 @@ width="300" />
 - 🪟 Responsive main window with a sliding right panel and persistent user‑defined width.
 - 🎨 Customizable colors with pre‑made themes for instantly changing the application's appearance.
 - ⌨️ Keyboard navigation and shortcuts to manage your tasks (up/down arrows, Enter, Delete key)
-- 🌐 Localized in English, French, and Spanish.
+- 🌐 Localized in French, Spanish and English.
 
 (the MonthCalendar control follows the OS culture settings, as per WinForms design).
 
 ### How to Run
-- Clone this repository with Git
-- Open in Visual Studio 2022
-- Build the project with CTRL+B and run it.
+- Click on the green Code button of this page and copy the link .git
+- Open Visual Studio 2026
+- Click on Clone a repository
+- Paste the .git link into repository location and click on Clone button
+- Once the project is loaded, switch the build configuration to Release in the top toolbar
+- Build the project with Ctrl+B
+- Run it.
 
 ### Download
 Go to the [Releases](https://github.com/laurentbarraud/LifeProManager/releases) section to download a packaged installer.
