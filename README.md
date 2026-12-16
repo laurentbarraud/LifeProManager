@@ -2,6 +2,7 @@
 A to-do list manager built with C#, WinForms, and SQLite for local data storage.
 
 Uses fuzzy matching with the Levenshtein distance algorithm to find similar words, even when they contain small spelling mistakes or typos.
+Includes a birthday reminder feature to help you keep track of important dates. 
 
 This fork is the actively maintained version, as the original co-author has discontinued development.
 
@@ -24,7 +25,7 @@ alt="Add task window"
 width="300" />
 </p>
 
-### Features
+## Features
 - 🚀 Fast, even with over 1,000 tasks.
 - 🧩 Straightforward architecture with clear responsibilities and predictable UI logic.
 - 📦 Everything fits in a single DB file.
@@ -41,7 +42,7 @@ width="300" />
 
 (the MonthCalendar control follows the OS culture settings, as per WinForms design).
 
-### How to Run
+## How to Run
 - Click on the green Code button of this page and copy the link .git
 - Open Visual Studio 2026
 - Click on Clone a repository
@@ -50,10 +51,10 @@ width="300" />
 - Build the project with Ctrl+B
 - Run it.
 
-### Download
-Go to the [Releases](https://github.com/laurentbarraud/LifeProManager/releases) section to download a packaged installer.
+## Download
+Go to the [Releases](https://github.com/laurentbarraud/LifeProManager/releases) section to download a packaged installer. Recommended if you prefer testing without installing Visual Studio. 
 
-### Contributing
+## Contributing
 For any suggestion of improvement or bug report, feel free to:
 - Open an issue
 - Submit a PR if you can code it yourself 
