@@ -1,7 +1,7 @@
 ﻿/// <file>frmMain.cs</file>
 /// <author>Laurent Barraud, David Rossy and Julien Terrapon</author>
-/// <version>1.8.3</version>
-/// <date>November 28th, 2026</date>
+/// <version>1.8.4</version>
+/// <date>December 16th 2026</date>
 
 using Microsoft.Win32; // This library is used to give a fade animation to the window. 
 using System.ComponentModel;

@@ -2,16 +2,18 @@
 
   <PropertyGroup>
     <OutputType>WinExe</OutputType>
-    <TargetFramework>net9.0-windows</TargetFramework>
+    <TargetFramework>net11.0-windows7.0</TargetFramework>
     <Nullable>enable</Nullable>
     <UseWindowsForms>true</UseWindowsForms>
     <ImplicitUsings>enable</ImplicitUsings>
-    <AssemblyVersion>1.8.3</AssemblyVersion>
-    <FileVersion>1.8.3</FileVersion>
+    <AssemblyVersion>1.8.4</AssemblyVersion>
+    <FileVersion>1.8.4</FileVersion>
     <StartupObject>LifeProManager.Program</StartupObject>
     <ApplicationIcon>LPM-icon.ico</ApplicationIcon>
     <Description>To-do list manager.</Description>
     <Title>LifeProManager</Title>
+    <Version>1.8.4</Version>
+    <Copyright>(c) 2019-2026</Copyright>
   </PropertyGroup>
 
   <ItemGroup>
