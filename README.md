@@ -1,8 +1,5 @@
 ## Life Pro Manager
-A to-do list manager built with C#, WinForms, and SQLite for local data storage.
-
-Uses fuzzy matching with the Levenshtein distance algorithm to find similar words, even when they contain small spelling mistakes or typos.
-Includes a birthday reminder feature to help you keep track of important dates. 
+A to-do list manager built with C#, WinForms, and SQLite to store your data locally. 
 
 This fork is the actively maintained version, as the original co-author has discontinued development.
 
@@ -43,7 +40,7 @@ width="300" />
 (the MonthCalendar control follows the OS culture settings, as per WinForms design).
 
 ## How to Run
-- Click on the green Code button of this page and copy the link .git
+- Click on the green Code button of this page and copy the .git link
 - Open Visual Studio 2026
 - Click on Clone a repository
 - Paste the .git link into repository location and click on Clone button
